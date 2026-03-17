@@ -19,7 +19,11 @@ const Navbar = () => {
           <a href="#contact">Contact</a>
         </li>
         <li>
-          <a href="/resume.pdf" className="resume-btn" target="_blank">
+          <a
+            href="/KSR_Resume.pdf"
+            className="resume-btn"
+            download="KSR_Resume.pdf"
+          >
             Resume
           </a>
         </li>

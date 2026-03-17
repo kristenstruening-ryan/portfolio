@@ -5,21 +5,27 @@ import profilePic from "../assets/profile-pic.jpg";
 
 const About = () => {
   const skills = [
-    "React",
     "JavaScript",
+    "TypeScript",
     "Python",
-    "AWS",
-    "Redux",
     "Node.js",
+    "React",
+    "Redux",
+    "AWS",
     "CSS3",
     "HTML5",
     "PostgreSQL",
+    "SQL & NoSWL",
     "Prisma",
+    "SQLAlchemy",
+    "Sequelize",
     "Tailwind",
     "FastAPI",
     "Github",
     "Google Cloud",
     "MaterialUI",
+    'Flask',
+
   ];
   return (
     <motion.section

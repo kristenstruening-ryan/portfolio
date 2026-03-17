@@ -1,16 +1,46 @@
-# React + Vite
+# Kristen Struening-Ryan | Fullstack Developer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Building scalable web applications with a focus on modern DevOps and Type-safety.
 
-Currently, two official plugins are available:
+[📄 Download My Resume](./public/KSR_Resume.pdf) | [🌐 Live Portfolio](https://portfolio-site.onrender.com) | [💼 LinkedIn](https://www.linkedin.com/in/kristen-struening-ryan-2794a33b2/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🛠 Featured Project: FinVault
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A fullstack dashboard designed to track assets and transactions with high data integrity.
 
-## Expanding the ESLint configuration
+### 🚀 Technical Highlights & Decisions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Deployment Architecture:** Orchestrated a dual-service deployment on **Render** using **Docker** and `render.yaml` (Blueprints).
+- **Multi-Stage Docker Builds:** Implemented multi-stage builds to optimize image size and security, separating the build environment (Node 22) from the production server (Nginx/Node-slim).
+- **Database Integrity:** Leveraged **Prisma ORM** with **PostgreSQL (Neon)**. Utilized Prisma Transactions to ensure atomic updates between asset rebalancing and transaction logging.
+- **Type Safety:** Developed with **TypeScript** across the entire stack to catch errors during build-time rather than run-time.
+- **CI/CD:** Configured automated deployment pipelines where environment variables are injected as build-arguments, ensuring seamless transitions from local development to production.
+
+---
+
+## 💻 Tech Stack
+
+| Category         | Technologies                                 |
+| ---------------- | -------------------------------------------- |
+| **Frontend**     | React, TypeScript, Vite, Redux, Tailwind CSS |
+| **Backend**      | Node.js, Express, Python                     |
+| **Database/ORM** | PostgreSQL, Prisma, AWS RDS                  |
+| **DevOps/Tools** | Docker, Render Blueprints, Git, Nginx        |
+
+---
+
+## 🔧 Deployment Workflow
+
+To ensure environment parity, I utilize a containerized workflow:
+
+1.  **Containerization:** Every service includes a `Dockerfile` to lock in Node versions and dependencies.
+2.  **Orchestration:** `render.yaml` defines the infrastructure-as-code, managing the handshake between the React frontend and Express backend.
+3.  **Security:** Secrets and API keys (like JWT_SECRET and FINNHUB_KEY) are managed via encrypted environment variables, never hardcoded.
+
+---
+
+### 📬 Let's Connect!
+
+I am currently looking for new opportunities in Fullstack Development. If you like what you see, feel free to reach out!

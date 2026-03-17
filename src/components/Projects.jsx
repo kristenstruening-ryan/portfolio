@@ -2,40 +2,43 @@ import React from "react";
 import { motion } from "framer-motion";
 import "./Projects.css";
 import placeholderImg from "../assets/placeholder.jpg";
+import FinVault_Dashboard from "../assets/FinVault_Dashboard.png";
 
 const projects = [
   {
     id: 1,
-    title: "Project One",
-    description: "First project",
-    stack: "tech stack here",
-    link: "https://link.com",
-    image: placeholderImg,
+    title: "FinVault",
+    description:
+      "FinVault is a full-stack asset management application designed for the modern investor. Built with a focus on high-performance data visualization and clean UI, it allows users to track diversified holdings across stocks, crypto, and ETFs in a single, unified view.",
+    stack:
+      "TypeScript, React, TailwindCSS, Node.js/Express, PostgreSQL, Prisma ORM, Finnhub API",
+    link: "https://finvault-frontend.onrender.com",
+    image: FinVault_Dashboard,
   },
-  {
-    id: 2,
-    title: "Project Two",
-    description: "Second project",
-    stack: "tech stack here",
-    link: "https://link.com",
-    image: placeholderImg,
-  },
-  {
-    id: 3,
-    title: "Project Three",
-    description: "Third project",
-    stack: "tech stack here",
-    link: "https://link.com",
-    image: placeholderImg,
-  },
-  {
-    id: 4,
-    title: "Project Four",
-    description: "Forth project",
-    stack: "tech stack here",
-    link: "https://link.com",
-    image: placeholderImg,
-  },
+  // {
+  //   id: 2,
+  //   title: "Project Two",
+  //   description: "Second project",
+  //   stack: "tech stack here",
+  //   link: "https://link.com",
+  //   image: placeholderImg,
+  // },
+  // {
+  //   id: 3,
+  //   title: "Project Three",
+  //   description: "Third project",
+  //   stack: "tech stack here",
+  //   link: "https://link.com",
+  //   image: placeholderImg,
+  // },
+  // {
+  //   id: 4,
+  //   title: "Project Four",
+  //   description: "Forth project",
+  //   stack: "tech stack here",
+  //   link: "https://link.com",
+  //   image: placeholderImg,
+  // },
 ];
 
 const Projects = () => {
