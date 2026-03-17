@@ -2,7 +2,7 @@
 
 > Building scalable web applications with a focus on modern DevOps and Type-safety.
 
-[📄 Download My Resume](./public/KSR_Resume.pdf) | [🌐 Live Portfolio](https://portfolio-site.onrender.com) | [💼 LinkedIn](https://www.linkedin.com/in/kristen-struening-ryan-2794a33b2/)
+[📄 Download My Resume](./public/KSR_Resume.pdf) | [🌐 Live Portfolio](https://portfolio-site-l4qw.onrender.com/) | [💼 LinkedIn](https://www.linkedin.com/in/kristen-struening-ryan-2794a33b2/)
 
 ---
 
